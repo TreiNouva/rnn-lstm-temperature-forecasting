@@ -5,7 +5,7 @@ Deep Learning project by **Muhamad Fitra Kurnia (2802412332)**, Computer Science
 This project forecasts tomorrow's minimum temperature in Melbourne from the previous 30 days. It compares a Vanilla RNN (SimpleRNN) and an LSTM under the same settings.
 
 - Notebook: [`RNN_LSTM_Temperature_Forecasting.ipynb`](RNN_LSTM_Temperature_Forecasting.ipynb)
-- Google Colab: [Open in Colab](PASTE_COLAB_LINK_HERE)
+- Google Colab: https://colab.research.google.com/drive/1Ts6-gWUVtQbhlDYzSQ_FmeFoNxNWamJd?usp=sharing
 
 ---
 
